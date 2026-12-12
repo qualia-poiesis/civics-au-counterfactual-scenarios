@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "civics-au-counterfactual-scenarios",
+  "domain": "made_world",
+  "work_packet": "CIVICS-AU-COUNTERFACTUAL",
+  "entity_iri": "https://qualia.poiesis.org/entities/civics-au-counterfactual-scenarios",
+  "entry_source": "source/civics-au-counterfactual-scenarios.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
