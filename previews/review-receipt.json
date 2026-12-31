@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 48768,
-    "path": "\\\\?\\C:\\github\\poiesis\\civics-au-counterfactual-scenarios\\dist\\civics-au-counterfactual-scenarios.10d",
+    "path": "\\/?/<workspace>/poiesis/civics-au-counterfactual-scenarios/dist/civics-au-counterfactual-scenarios.10d",
     "sha256": "c532bf0c8f839a7d7e9f31104fec76eec3361998d4265a7c7b5b8f07af1f6e68"
   },
   "textures": {
