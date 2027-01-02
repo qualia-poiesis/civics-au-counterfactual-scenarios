@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 170816,
-    "path": "\\\\?\\C:\\github\\poiesis\\civics-au-counterfactual-scenarios\\dist\\civics-au-counterfactual-scenarios.10d",
+    "path": "civics-au-counterfactual-scenarios/dist/civics-au-counterfactual-scenarios.10d",
     "sha256": "ebcb8dfd56485b2dadbb0b3b28320a77f4a0a3b4c928fab5fd0b4f858dafcb65"
   },
   "textures": {
     "asset_key": "outputs/civics-au-counterfactual-scenarios.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\civics-au-counterfactual-scenarios\\dist\\civics-au-counterfactual-scenarios.hmc",
+    "hmc_path": "civics-au-counterfactual-scenarios/dist/civics-au-counterfactual-scenarios.hmc",
     "hmc_sha256": "630e61bd37996a26e4d91086023764fb11a72175b1141e2f4c9212be8a5848c4",
     "requested": 0,
     "resident": 0
