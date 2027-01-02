@@ -3,7 +3,7 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       1.25,
-      1.4466899633407593,
+      1.446285367012024,
       1.25
     ],
     "bounds_min": [
@@ -12,11 +12,11 @@
       -1.25
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 5.390450477600098,
+    "camera_distance": 5.390234470367432,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.7233449816703796,
+      0.723142683506012,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 5.390450477600098,
+    "requested_camera_distance": 5.390234470367432,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2896,
-    "vertex_count": 1454,
+    "triangle_count": 12256,
+    "vertex_count": 6134,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 48768,
-    "path": "\\/?/<workspace>/poiesis/civics-au-counterfactual-scenarios/dist/civics-au-counterfactual-scenarios.10d",
-    "sha256": "c532bf0c8f839a7d7e9f31104fec76eec3361998d4265a7c7b5b8f07af1f6e68"
+    "bytes": 170816,
+    "path": "\\\\?\\C:\\github\\poiesis\\civics-au-counterfactual-scenarios\\dist\\civics-au-counterfactual-scenarios.10d",
+    "sha256": "ebcb8dfd56485b2dadbb0b3b28320a77f4a0a3b4c928fab5fd0b4f858dafcb65"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/civics-au-counterfactual-scenarios.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\civics-au-counterfactual-scenarios\\dist\\civics-au-counterfactual-scenarios.hmc",
+    "hmc_sha256": "630e61bd37996a26e4d91086023764fb11a72175b1141e2f4c9212be8a5848c4",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 249959,
-      "camera_distance_applied": 5.390450477600098,
-      "camera_distance_requested": 5.390450477600098,
+      "bytes": 691698,
+      "camera_distance_applied": 5.390234470367432,
+      "camera_distance_requested": 5.390234470367432,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.7233449816703796,
+        0.723142683506012,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "a6791dfe587550384c1c38daa0943fc29d9c346dcd5802520d7c4e29a9ad21e7",
-      "width": 2048
+      "height": 768,
+      "sha256": "eac957b1274d1ba0118ced03bfad0f164a38bf6548fb478f64d5018afa3bff0b",
+      "width": 768
     },
     {
-      "bytes": 196087,
-      "camera_distance_applied": 5.390450477600098,
-      "camera_distance_requested": 5.390450477600098,
+      "bytes": 680765,
+      "camera_distance_applied": 5.390234470367432,
+      "camera_distance_requested": 5.390234470367432,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.7233449816703796,
+        0.723142683506012,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "b435cd1ba181f532c5141bbae85fb3079d568b53b923f3518dc56d7bc498fe3a",
-      "width": 2048
+      "height": 768,
+      "sha256": "0786b3369353d0f18bd4781fc0c919349df3a69094d29c4ff68678fcaf13c71c",
+      "width": 768
     },
     {
-      "bytes": 195324,
-      "camera_distance_applied": 5.390450477600098,
-      "camera_distance_requested": 5.390450477600098,
+      "bytes": 680006,
+      "camera_distance_applied": 5.390234470367432,
+      "camera_distance_requested": 5.390234470367432,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.7233449816703796,
+        0.723142683506012,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "763de5cb03cba803b27611165aee6fe2012e0a42fccd58fbaf207efb4a90da11",
-      "width": 2048
+      "height": 768,
+      "sha256": "3c003300e929db9c28944fc0e37e05b13a202d56e08c920eaa4369ad63c0c2d0",
+      "width": 768
     }
   ]
 }
